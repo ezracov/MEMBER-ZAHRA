@@ -52,7 +52,7 @@
 {"token" : "051", "nama": "RIZAL", "pangkalan": "SK"},
 {"token" : "052", "nama": "SADUY", "pangkalan": "IGP"},
 {"token" : "053", "nama": "TYO", "pangkalan": "JRC"},
-{"token" : "054", "nama": "MIMIN", "pangkalan": "MURSID AMANAH"},
+{"token" : "054", "nama": "MUMIN", "pangkalan": "MURSID AMANAH"},
 {"token" : "055", "nama": "DEDE ACIL", "pangkalan": "BDC"},
 {"token" : "056", "nama": "JENAL ABIDIN JKT", "pangkalan": "FREELANCE"},
 {"token" : "057", "nama": "AMIR", "pangkalan": "SK"},
@@ -971,7 +971,6 @@
 {"token" : "973", "nama": "AMA", "pangkalan": "BDHAZ"},
 {"token" : "974", "nama": "ASEP HAMZAH", "pangkalan": "FAMILY "},
 {"token" : "975", "nama": "ADE", "pangkalan": "FREELANCE"},
-{"token" : "976", "nama": "P IMAM", "pangkalan": "BATAVIA"},
 {"token" : "977", "nama": "HASAN JAIDI", "pangkalan": "JOGLO"},
 {"token" : "978", "nama": "DADAN", "pangkalan": "WRC"},
 {"token" : "979", "nama": "ADE LUKMAN", "pangkalan": "JABAL AHDAR"},
@@ -1195,7 +1194,7 @@
 {"token" : "1197", "nama": "BOANG", "pangkalan": "FAMILY PONCORAN"},
 {"token" : "1198", "nama": "SIDIK PERMANA", "pangkalan": "ALFATHAN"},
 {"token" : "1199", "nama": "NAJIB", "pangkalan": "MURSID AMANH"},
-{"token" : "1200", "nama": "PA DEDI", "pangkalan": "FREELANCE"},
+{"token" : "1200", "nama": "PA DEDI ROSADI", "pangkalan": "FREELANCE"},
 {"token" : "1201", "nama": "ANGGA", "pangkalan": "JDC"},
 {"token" : "1202", "nama": "KEBEL", "pangkalan": "SK"},
 {"token" : "1203", "nama": "IYAN MULYANA", "pangkalan": "ALAKEFEK"},
@@ -1385,6 +1384,10 @@
 {"token" : "1386", "nama": "P RAHMAT", "pangkalan": "ARAHIM"},
 {"token" : "1388", "nama": "UJANG JAJAT", "pangkalan": "PPGC"},
 {"token" : "1390", "nama": "UMAR", "pangkalan": "KPCP REBORN"},
-{"token" : "1389", "nama": "SADUL", "pangkalan": "BEDOG LOCOT"}
+{"token" : "1389", "nama": "SADUL", "pangkalan": "BEDOG LOCOT"},
+{"token" : "1391", "nama": "NURDIN", "pangkalan": "OASIS"},
+{"token" : "1392", "nama": "ZUBAIR UMAR", "pangkalan": "MS"},
+{"token" : "1394", "nama": "NURJEN", "pangkalan": "ARAHIM"},
+{"token" : "1393", "nama": "GANDI", "pangkalan": "FREELANCE"}
 ]
 
