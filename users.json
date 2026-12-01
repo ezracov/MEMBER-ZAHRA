@@ -115,7 +115,7 @@
 {"token" : "114", "nama": "SANDI", "pangkalan": "PIONEER"},
 {"token" : "115", "nama": "IRWAN SALEH", "pangkalan": "WDS"},
 {"token" : "116", "nama": "JAMAL", "pangkalan": "EXIST"},
-{"token" : "117", "nama": "JAMIL ex PPGC", "pangkalan": "MS"},
+{"token" : "117", "nama": "JAMIL", "pangkalan": "MS"},
 {"token" : "118", "nama": "ASUN", "pangkalan": "BDHAZ"},
 {"token" : "119", "nama": "MUMU", "pangkalan": "BET ASPUR"},
 {"token" : "120", "nama": "AYI SAEPUDIN", "pangkalan": "ANAZMA"},
@@ -674,7 +674,7 @@
 {"token" : "675", "nama": "JAENUDIN", "pangkalan": "CRC 2"},
 {"token" : "676", "nama": "DASEP", "pangkalan": "KGWM"},
 {"token" : "677", "nama": "WAWAN", "pangkalan": "JKT"},
-{"token" : "678", "nama": "ADAM", "pangkalan": "TRIPLE S"},
+{"token" : "678", "nama": "ADAM", "pangkalan": "JRC"},
 {"token" : "679", "nama": "SUHENDI", "pangkalan": "ALFARUQ"},
 {"token" : "680", "nama": "HERMAN", "pangkalan": "EXIST"},
 {"token" : "681", "nama": "DUDI", "pangkalan": "RANTAU"},
@@ -1365,7 +1365,7 @@
 {"token" : "1369", "nama": "ANDI", "pangkalan": "JKT"},
 {"token" : "1370", "nama": "WAHID", "pangkalan": "STT"},
 {"token" : "1371", "nama": "DASEP", "pangkalan": "DESTROY"},
-{"token" : "1372", "nama": "AYI", "pangkalan": "SAMPAY"},
+{"token" : "1372", "nama": "AYI", "pangkalan": "AL AMIN"},
 {"token" : "1373", "nama": "GIYANTO", "pangkalan": "ALAKEFEK"},
 {"token" : "NON MEMBER", "nama": "NON MEMBER", "pangkalan": "NON MEMBER"},
 {"token" : "1376", "nama": "H RAHMAT", "pangkalan": "SB35"},
@@ -1388,6 +1388,8 @@
 {"token" : "1391", "nama": "NURDIN", "pangkalan": "OASIS"},
 {"token" : "1392", "nama": "ZUBAIR UMAR", "pangkalan": "MS"},
 {"token" : "1394", "nama": "NURJEN", "pangkalan": "ARAHIM"},
-{"token" : "1393", "nama": "GANDI", "pangkalan": "FREELANCE"}
+{"token" : "1393", "nama": "GANDI", "pangkalan": "FREELANCE"},
+{"token" : "1395", "nama": "BOIM", "pangkalan": "SAMPAY"},
+{"token" : "1396", "nama": "FERDIN", "pangkalan": "CRC2"}
 ]
 
