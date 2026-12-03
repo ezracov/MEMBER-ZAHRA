@@ -363,6 +363,13 @@
 {"token": "1274", "nama": "NAFIS", "pangkalan":"FREELANCE", "tanggal":"29/11/2026", "jenis":"PINJAMAN", "nilai":-300000},
 {"token": "268", "nama": "SADONG", "pangkalan":"FAMILY", "tanggal":"01/12/2026", "jenis":"PINJAMAN", "nilai":1000000},
 {"token": "191", "nama": "H BABAS", "pangkalan":"JRC", "tanggal":"01/12/2026", "jenis":"TABUNGAN", "nilai":400000},
-{"token": "213", "nama": "AGUS", "pangkalan":"CRC 2", "tanggal":"01/12/2026", "jenis":"TABUNGAN", "nilai":200000}
+{"token": "213", "nama": "AGUS", "pangkalan":"CRC 2", "tanggal":"01/12/2026", "jenis":"TABUNGAN", "nilai":200000},
+{"token": "263", "nama": "JAYA", "pangkalan":"NNC", "tanggal":"03/12/2026", "jenis":"TABUNGAN", "nilai":800000},
+{"token": "248", "nama": "SOLIHIN", "pangkalan":"OASIS", "tanggal":"03/12/2026", "jenis":"TABUNGAN", "nilai":100000},
+{"token": "970", "nama": "USEP", "pangkalan":"JDC", "tanggal":"03/12/2026", "jenis":"TABUNGAN", "nilai":570000},
+{"token": "458", "nama": "ANWAR", "pangkalan":"PIONEER", "tanggal":"03/12/2026", "jenis":"TABUNGAN", "nilai":50000},
+{"token": "317", "nama": "JANI", "pangkalan":"JRC", "tanggal":"03/12/2026", "jenis":"TABUNGAN", "nilai":550000},
+{"token": "1025", "nama": "OBENG", "pangkalan":"4G", "tanggal":"03/12/2026", "jenis":"TABUNGAN", "nilai":170000},
+{"token": "059", "nama": "RENDI", "pangkalan":"JDC", "tanggal":"03/12/2026", "jenis":"TABUNGAN", "nilai":200000}
 ]
 
