@@ -201,7 +201,7 @@
 {"token": "397", "nama": "H HOLIL", "pangkalan":"SGA", "tanggal":"03/09/2026", "jenis":"TABUNGAN", "nilai":550000},
 {"token": "699", "nama": "DEDE", "pangkalan":"SGA", "tanggal":"03/09/2026", "jenis":"TABUNGAN", "nilai":100000},
 {"token": "017", "nama": "POLEM", "pangkalan":"JRC", "tanggal":"04/09/2026", "jenis":"TABUNGAN", "nilai":470000},
-{"token": "948", "nama": "P BIBIH", "pangkalan":"WHIFER", "tanggal":"04/09/2026", "jenis":"TABUNGAN", "nilai":150000},
+{"token": "948", "nama": "P BIBIH", "pangkalan":"NEWSTAR", "tanggal":"04/09/2026", "jenis":"TABUNGAN", "nilai":150000},
 {"token": "1252", "nama": "AGAY", "pangkalan":"JRC", "tanggal":"04/09/2026", "jenis":"TABUNGAN", "nilai":70000},
 {"token": "548", "nama": "ARIF", "pangkalan":"JRC", "tanggal":"04/09/2026", "jenis":"TABUNGAN", "nilai":350000},
 {"token": "174", "nama": "IYAN", "pangkalan":"JRC", "tanggal":"04/09/2026", "jenis":"TABUNGAN", "nilai":100000},
@@ -331,7 +331,7 @@
 {"token": "544", "nama": "ILHAM JHON", "pangkalan":"BDHAZ", "tanggal":"08/11/2026", "jenis":"TABUNGAN", "nilai":150000},
 {"token": "212", "nama": "RINA", "pangkalan":"IPPA", "tanggal":"09/11/2026", "jenis":"TABUNGAN", "nilai":1700000},
 {"token": "155", "nama": "ARIS", "pangkalan":"LF", "tanggal":"17/11/2026", "jenis":"TABUNGAN", "nilai":2000000},
-{"token": "948", "nama": "P BIBIH", "pangkalan":"WHIFER", "tanggal":"17/11/2026", "jenis":"TABUNGAN", "nilai":250000},
+{"token": "948", "nama": "P BIBIH", "pangkalan":"NEWSTAR", "tanggal":"17/11/2026", "jenis":"TABUNGAN", "nilai":250000},
 {"token": "511", "nama": "H LILI", "pangkalan":"LF", "tanggal":"17/11/2026", "jenis":"TABUNGAN", "nilai":300000},
 {"token": "429", "nama": "AMIN", "pangkalan":"IPPA", "tanggal":"17/11/2026", "jenis":"PINJAMAN", "nilai":100000},
 {"token": "370", "nama": "H AHMAD", "pangkalan":"SDS", "tanggal":"17/11/2026", "jenis":"PINJAMAN", "nilai":150000},
@@ -383,6 +383,8 @@
 {"token": "207", "nama": "YADI", "pangkalan":"SAVANA", "tanggal":"08/12/2026", "jenis":"TABUNGAN", "nilai":3000000},
 {"token": "207", "nama": "YADI", "pangkalan":"SAVANA", "tanggal":"08/12/2026", "jenis":"TABUNGAN", "nilai":190000},
 {"token": "1353", "nama": "DAFFA", "pangkalan":"SK", "tanggal":"08/12/2026", "jenis":"TABUNGAN", "nilai":60000},
-{"token": "059", "nama": "RENDI", "pangkalan":"JDC", "tanggal":"08/12/2026", "jenis":"TABUNGAN", "nilai":180000}
+{"token": "059", "nama": "RENDI", "pangkalan":"JDC", "tanggal":"08/12/2026", "jenis":"TABUNGAN", "nilai":180000},
+{"token": "185", "nama": "BONDOL", "pangkalan":"H2GU", "tanggal":"13/12/2026", "jenis":"TABUNGAN", "nilai":750000},
+{"token": "354", "nama": "IRFAN", "pangkalan":"IPPA", "tanggal":"13/12/2026", "jenis":"TABUNGAN", "nilai":120000}
 ]
 
