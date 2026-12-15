@@ -107,7 +107,7 @@
 {"token" : "106", "nama": "H OBENG", "pangkalan": "KB"},
 {"token" : "107", "nama": "ASEP JANDAN", "pangkalan": "ALFARUQ"},
 {"token" : "108", "nama": "ASEP LUKMAN", "pangkalan": "GSPP"},
-{"token" : "109", "nama": "YUDA", "pangkalan": "JRC"},
+{"token" : "109", "nama": "AKRAMA YUDA", "pangkalan": "JRC"},
 {"token" : "110", "nama": "H DASENG", "pangkalan": "JRC"},
 {"token" : "111", "nama": "BLEK", "pangkalan": "EXIST"},
 {"token" : "112", "nama": "ALI", "pangkalan": "FAMILY PONCORAN"},
@@ -832,7 +832,7 @@
 {"token" : "833", "nama": "ABUDIN", "pangkalan": "ALAKEFEK"},
 {"token" : "834", "nama": "H ANDI", "pangkalan": "SEKTOR C"},
 {"token" : "835", "nama": "DAMIRI", "pangkalan": "JKT"},
-{"token" : "836", "nama": "MUNIR", "pangkalan": "FAMILY ROMI"},
+{"token" : "836", "nama": "MUNIR ROMI", "pangkalan": "FAMILY"},
 {"token" : "837", "nama": "EDI", "pangkalan": "STT"},
 {"token" : "838", "nama": "DAHONG", "pangkalan": "BMG"},
 {"token" : "839", "nama": "AEF", "pangkalan": "ALAKEFEK"},
@@ -1037,7 +1037,7 @@
 {"token" : "1040", "nama": "WENDI", "pangkalan": "FATNER FAMILY"},
 {"token" : "1041", "nama": "RUSDI", "pangkalan": "FAMILY"},
 {"token" : "1042", "nama": "AYI SADUNG", "pangkalan": "DESTROY"},
-{"token" : "1043", "nama": "DADI", "pangkalan": "KB"},
+{"token" : "1043", "nama": "DADI KB", "pangkalan": "AMANAH HOLIDAY"},
 {"token" : "1044", "nama": "IRFAN", "pangkalan": "FAMILY PONCORAN"},
 {"token" : "1045", "nama": "UCOK", "pangkalan": "JKT"},
 {"token" : "1046", "nama": "YADI KACAMATA", "pangkalan": "SAVANA"},
@@ -1417,6 +1417,9 @@
 {"token" : "1420", "nama": "M BASIR", "pangkalan": "SAVANA"},
 {"token" : "1422", "nama": "SANUT", "pangkalan": "SGA"},
 {"token" : "1423", "nama": "RULI", "pangkalan": "WDS"},
-{"token" : "1424", "nama": "ALFI AZIS", "pangkalan": "CBS"}
+{"token" : "1424", "nama": "ALFI AZIS", "pangkalan": "CBS"},
+{"token" : "1425", "nama": "PUAD", "pangkalan": "BOGOR"},
+{"token" : "1426", "nama": "INDRA CEMARA", "pangkalan": "PESONA ALAM"},
+{"token" : "1427", "nama": "AGUS SURYANA", "pangkalan": "SB35"}
 ]
 
