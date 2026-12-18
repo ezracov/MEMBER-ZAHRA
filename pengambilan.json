@@ -387,6 +387,8 @@
 {"token": "185", "nama": "BONDOL", "pangkalan":"H2GU", "tanggal":"13/12/2026", "jenis":"TABUNGAN", "nilai":750000},
 {"token": "354", "nama": "IRFAN", "pangkalan":"IPPA", "tanggal":"13/12/2026", "jenis":"TABUNGAN", "nilai":120000},
 {"token": "172", "nama": "DOYOK", "pangkalan":"JRC", "tanggal":"15/12/2026", "jenis":"TABUNGAN", "nilai":690000},
-{"token": "524", "nama": "IJAL", "pangkalan":"BEDOG LOCOT", "tanggal":"15/12/2026", "jenis":"TABUNGAN", "nilai":350000}
+{"token": "524", "nama": "IJAL", "pangkalan":"BEDOG LOCOT", "tanggal":"15/12/2026", "jenis":"TABUNGAN", "nilai":350000},
+{"token": "799", "nama": "MUJAHID", "pangkalan":"BGC", "tanggal":"18/12/2026", "jenis":"TABUNGAN", "nilai":200000},
+{"token": "431", "nama": "ARDAN", "pangkalan":"BBS", "tanggal":"18/12/2026", "jenis":"TABUNGAN", "nilai":825000}
 ]
 
